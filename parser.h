@@ -1,8 +1,15 @@
 #ifndef PARSER_H_INCLUDED
 #define PARSER_H_INCLUDED
 
-#include <bits/stdc++.h>
-
+#include <iostream>
+#include <vector>
+#include <string>
+#include <sstream>
+#include <fstream>
+#include <tuple>
+#include <algorithm>
+#include <queue>
+#include <unordered_map>
 using namespace std;
 
 /** This file handles parsing the data we are going to work with **/

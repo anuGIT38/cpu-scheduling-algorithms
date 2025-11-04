@@ -1,4 +1,10 @@
-#include <bits/stdc++.h>
+#include <iostream>
+#include <vector>
+#include <queue>
+#include <tuple>
+#include <algorithm>
+#include <unordered_map>
+#include <cmath>
 #include "parser.h"
 
 #define all(v) v.begin(), v.end()
